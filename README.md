@@ -11,7 +11,7 @@ A focused IELTS preparation platform built around daily habit formation through 
 - Streak freeze protection
 
 ### Practice System
-- Swipe-based question interface
+- Swipe-based question interface(interacting)
 - Instant feedback on answers
 - Multiple session lengths (2min, 5min, 10min)
 - Progress tracking
